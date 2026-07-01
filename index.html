@@ -42,11 +42,7 @@
           </div>
         </div>
 
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">View Projects</a>
-          <a class="btn btn-secondary" href="#contact">Get in Touch</a>
-          <a class="btn btn-secondary" href="resume.pdf" download>Download Resume</a>
-        </div>
+
       </div>
     </header>
 
@@ -66,21 +62,32 @@
         </div>
         <div class="timeline-grid">
           <article class="card timeline-card">
-            <p class="timeline-date">2024–2026</p>
-            <h3>Champlain College</h3>
-            <p>Game Programming & Computer Science Student with a focus in AI and Machine Learning</p>
+            <div class="timeline-image" style="background-image: url('images/education1.jpg');" data-image="images/education1.jpg" role="button" tabindex="0" aria-label="Open education photo"></div>
+            <div class="timeline-card-content">
+              <p class="timeline-date">2023–2026</p>
+              <h3>Champlain College</h3>
+              <p>Game Programming & Computer Science Student with a focus in AI and Machine Learning.
+                I graduated with a 3.764 GPA, with a Bachelor of Science degree.
+              </p>
+            </div>
           </article>
           <article class="card timeline-card">
-            <p class="timeline-date">2024</p>
-            <h3>Kyoto Internship</h3>
-            <p>Worked as a backend developer setting up the database and networking for Galari.</p>
+            <div class="timeline-image" style="background-image: url('images/KyotoIntern.jpg');" data-image="images/KyotoIntern.jpg" role="button" tabindex="0" aria-label="Open internship photo"></div>
+            <div class="timeline-card-content">
+              <p class="timeline-date">2025</p>
+              <h3>Kyoto Internship</h3>
+              <p>I worked as a backend developer setting up the database and networking for Galari, a new company designing picture frames utilizing Electronic paper technology.</p>
+            </div>
           </article>
-          <article class="card timeline-card">
-            <p class="timeline-date">2024</p>
-            <h3>Internship</h3>
-            <p>Software & Research Experience</p>
-            <p>Built, tested, and refined technical ideas through collaborative, real-world projects and research-focused work.</p>
-          </article>
+          <!-- <article class="card timeline-card">
+            <div class="timeline-image" style="background-image: url('images/education3.jpg');" data-image="images/education3.jpg" role="button" tabindex="0" aria-label="Open internship photo"></div>
+            <div class="timeline-card-content">
+              <p class="timeline-date">2024</p>
+              <h3>Certification 1</h3>
+              <p>Something</p>
+              <p>words</p>
+            </div>
+          </article> -->
         </div>
       </section>
 
@@ -127,6 +134,13 @@
       <p>© 2026 Lily • Built for dev showcases.</p>
     </footer>
 
+    <div id="image-modal" class="image-modal" aria-hidden="true">
+      <div class="image-modal-backdrop" data-close></div>
+      <div class="image-modal-content">
+        <button class="modal-close" data-close aria-label="Close image viewer">×</button>
+        <img class="modal-image" src="" alt="Expanded education photo" />
+      </div>
+    </div>
     <script src="script.js"></script>
   </body>
 </html>
