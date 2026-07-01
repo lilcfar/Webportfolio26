@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lily's Dev Portfolio</title>
+    <meta
+      name="description"
+      content="A web portfolio for showcasing projects, prototypes, and creative builds."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+
+    <header class="hero">
+      <nav class="nav">
+        <a href="#top" class="brand">Lily<span>.dev</span></a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">GAME PROGRAMMER • SOFTWARE ENGINEER • ML </p>
+
+        <div class="about-layout hero-about">
+          <div class="card about-card">
+            <p>
+              I’m a creative developer who enjoys building interactive experiences, especially in game programming and systems design. I love turning ideas into playable moments and keeping my work growing with every new project.
+            </p>
+          </div>
+          <div class="card photo-card" aria-label="Portrait photo">
+            <img src="images/Facepic.png" alt="Lily portrait" class="about-photo" />
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          <a class="btn btn-secondary" href="resume.pdf" download>Download Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">PORTFOLIO</p>
+          <h2> Featured Projects </h2>
+        </div>
+
+        <div id="project-grid" class="project-grid"></div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">EDUCATION & INTERNSHIPS</p>
+        </div>
+        <div class="timeline-grid">
+          <article class="card timeline-card">
+            <p class="timeline-date">2024–2026</p>
+            <h3>Champlain College</h3>
+            <p>Game Programming & Computer Science Student with a focus in AI and Machine Learning</p>
+          </article>
+          <article class="card timeline-card">
+            <p class="timeline-date">2024</p>
+            <h3>Kyoto Internship</h3>
+            <p>Worked as a backend developer setting up the database and networking for Galari.</p>
+          </article>
+          <article class="card timeline-card">
+            <p class="timeline-date">2024</p>
+            <h3>Internship</h3>
+            <p>Software & Research Experience</p>
+            <p>Built, tested, and refined technical ideas through collaborative, real-world projects and research-focused work.</p>
+          </article>
+        </div>
+      </section>
+
+      
+
+      <section id="contact" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">CONTACT</p>
+            <h2>Let's Connect</h2>
+        </div>
+        <div class="card contact-card">
+          <p>
+            If you want to collaborate, talk about game ideas, or share a project opportunity, send a message.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:lilyfarr.daisy@gmail.com">Email Me</a>
+            <a class="btn btn-secondary" href="resume.pdf" download>Download Resume</a>
+          </div>
+          <div class="social-links">
+            <a class="social-link" href="https://www.instagram.com/forgott3npix3l?igsh=YXc0OTVmOTRtOGRj&utm_source=qr" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram" />
+            </a>
+            <a class="social-link" href="https://twitch.tv/forgott3npix3l" target="_blank" rel="noreferrer" aria-label="Twitch">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/twitch.svg" alt="Twitch" />
+            </a>
+            <a class="social-link" href="https://buymeacoffee.com/forgott3npix3l" target="_blank" rel="noreferrer" aria-label="Buy Me a Coffee">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/buymeacoffee.svg" alt="Buy Me a Coffee" />
+            </a>
+            <a class="social-link" href="https://youtube.com/@forgott3npix3l?si=h9dqKy1tbgS6bcXR" target="_blank" rel="noreferrer" aria-label="YouTube">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" />
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/lily-farr-86b9701ba" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" />
+            </a>
+            <a class="social-link" href="https://github.com/lilcfar" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" alt="GitHub" />
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Lily • Built for dev showcases.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
