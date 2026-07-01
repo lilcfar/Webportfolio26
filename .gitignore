@@ -1,0 +1,32 @@
+# Node and dependency folders
+node_modules/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# log files
+*.log
+
+# local environment files
+.env
+
+# IDE/project settings
+.idea/
+
+# build output
+dist/
+build/
+
+# system files
+*.swp
+*.swo
