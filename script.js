@@ -7,7 +7,7 @@ const starterProjects = [
     category: 'Prototype',
     description: 'This was my Capstone Project for Champlain College\'s Computer Science program. A proof-of-concept for a brain-computer interface that allows users to control smart home devices with their thoughts. The project also focused on accessibility and security aspects of BCI technology, as well as the need to decentralize neurotechnology as it becomes more prevalent to make it more accessible to a wider range of users.',
     github: 'https://github.com/xjessxx/wave_flight_app.git',
-    demo: 'https://github.com/xjessxx/wave_flight_app.git',
+    demo: 'https://sites.google.com/champlain.edu/capstone2025-26/section-4-dr-canovatchel/bci-for-accessibility',
     image: 'images/bci.JPG',
   },
   {
